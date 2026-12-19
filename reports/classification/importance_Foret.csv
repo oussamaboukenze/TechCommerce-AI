@@ -1,0 +1,59 @@
+feature,importance
+num__text_not,0.08621273360656954
+num__title_chars,0.07549436583582575
+num__title_not,0.06676161208451499
+num__text_great,0.06520733414884151
+num__title_great,0.06413765681585687
+num__text_but,0.055594998760430864
+num__chars,0.05075834828337356
+num__text_broke,0.04977132085265548
+num__words,0.04706253895779915
+num__text_good,0.04276489758339021
+num__title_good,0.03909301926850246
+num__text_poor,0.03874699020615217
+num__title_poor,0.037417394572653695
+num__year,0.03517871800266067
+num__price,0.024427622533370955
+num__text_love,0.023690369703233686
+num__title_but,0.02342424255584906
+num__text_after,0.021925541730259755
+num__text_easy,0.017002202233329034
+num__text_better,0.015656735167651762
+num__title_ok,0.015482944903332263
+num__text_ok,0.011130203206466337
+num__title_broke,0.01043952269590231
+num__text_cheap,0.010005294424584456
+num__title_after,0.008166453883185069
+num__title_easy,0.0059437836042529986
+cat__category_Computers & Accessories,0.005821964737328229
+cat__price_missing_True,0.005433120689963254
+cat__price_missing_False,0.005410361385793165
+num__title_love,0.004843266563127375
+"cat__category_Headphones, Earbuds & Accessories",0.004710341673806052
+num__title_cheap,0.004124450434141832
+cat__category_<absent>,0.00347231261158315
+cat__category_Camera & Photo,0.0032042071011516055
+cat__verified_purchase_True,0.0031176509811066217
+cat__verified_purchase_False,0.002987477268875907
+num__title_better,0.0027700496915384143
+cat__category_Television & Video,0.0025638639425898135
+cat__category_Portable Audio & Video,0.002294819057473258
+cat__category_Car & Vehicle Electronics,0.0016255768791000227
+cat__category_Home Audio,0.0015633735339200872
+cat__category_Accessories & Supplies,0.0009328984600573097
+cat__category_Wearable Technology,0.0008289605900884644
+"cat__category_GPS, Finders & Accessories",0.0007430154245621195
+cat__category_Security & Surveillance,0.0006631779336996092
+cat__category_infrequent_sklearn,0.00040075534328403947
+cat__category_Power Accessories,0.0002351145919557575
+cat__category_eBook Readers & Accessories,0.00018488411276421332
+cat__category_Electronics Warranties,0.0001466952370734354
+cat__category_Video Projectors,9.643035865557514e-05
+"cat__category_Household Batteries, Chargers & Accessories",8.142022029397617e-05
+cat__category_samsung_tradein,7.569930912349414e-05
+cat__category_Electronics Gift Guide - Top Tech for Gifting,4.52945959874703e-05
+cat__category_AmazonBasics Accessories,3.0650854151201584e-05
+cat__category_Vehicle Electronics Accessories,2.8486271945531355e-05
+cat__category_Gaming Accessories,2.5697235501083534e-05
+cat__category_Amazon Device Accessories,2.3583518385930147e-05
+cat__category_Tech Accessories for Dads & Grads,1.7553770327386426e-05

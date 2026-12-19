@@ -1,0 +1,21 @@
+# Datasets et fichiers volumineux (limite GitHub : 100 Mo par fichier)
+datasets/
+electronics_merged_200k.csv
+electronics_metadata_matched.jsonl
+electronics_reviews_stratified_200k.jsonl
+electronics_reviews_stratified_200k.csv
+electronics_reviews_sample.csv
+electronics_meta_sample.jsonl
+
+# Dépendances locales Python et caches
+.deps/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Système / IDE
+.DS_Store
+Thumbs.db
+.vscode/

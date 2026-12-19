@@ -1,0 +1,59 @@
+feature,importance
+num__title_chars,0.13963501186567037
+num__title_not,0.10237424150122129
+num__title_great,0.09094752460772645
+num__text_but,0.08251683238055012
+num__text_not,0.07114947553822425
+num__text_broke,0.056330527710923735
+num__title_good,0.048368105852175096
+num__year,0.04503388003622459
+num__text_great,0.041130937959033276
+num__text_poor,0.040691748390817996
+num__chars,0.0359816919456919
+num__title_poor,0.03596797087648079
+num__text_good,0.03454799475745633
+num__title_but,0.03418926315898963
+num__words,0.028820579040620214
+num__text_love,0.02367046855327826
+num__text_easy,0.01219741371934682
+num__text_better,0.01217733890179198
+num__title_ok,0.011834864028238428
+num__price,0.011750544320087597
+num__text_after,0.00882275197551854
+num__title_broke,0.004627689128602506
+cat__category_Computers & Accessories,0.0043246105219284
+num__title_easy,0.004026173502908125
+num__text_cheap,0.0038641870697452008
+num__title_love,0.0031451113906945803
+num__text_ok,0.002236930136942684
+num__title_after,0.0020789746113956675
+cat__price_missing_True,0.00146664001187982
+cat__price_missing_False,0.001318932915687489
+cat__category_Television & Video,0.0008876385412742954
+cat__verified_purchase_True,0.0008477426853767892
+cat__category_Camera & Photo,0.0006152296830496308
+num__title_cheap,0.000563384553812686
+cat__category_<absent>,0.0005552036250910399
+cat__verified_purchase_False,0.0004282992090394553
+"cat__category_Headphones, Earbuds & Accessories",0.000377735702039926
+num__title_better,0.00028388513358536434
+cat__category_Portable Audio & Video,0.00021246445687861262
+cat__category_Amazon Device Accessories,0.0
+cat__category_AmazonBasics Accessories,0.0
+cat__category_Accessories & Supplies,0.0
+cat__category_Home Audio,0.0
+cat__category_Gaming Accessories,0.0
+"cat__category_GPS, Finders & Accessories",0.0
+cat__category_Electronics Warranties,0.0
+cat__category_Car & Vehicle Electronics,0.0
+cat__category_Electronics Gift Guide - Top Tech for Gifting,0.0
+cat__category_Power Accessories,0.0
+"cat__category_Household Batteries, Chargers & Accessories",0.0
+cat__category_Video Projectors,0.0
+cat__category_Vehicle Electronics Accessories,0.0
+cat__category_Tech Accessories for Dads & Grads,0.0
+cat__category_Security & Surveillance,0.0
+cat__category_infrequent_sklearn,0.0
+cat__category_samsung_tradein,0.0
+cat__category_eBook Readers & Accessories,0.0
+cat__category_Wearable Technology,0.0

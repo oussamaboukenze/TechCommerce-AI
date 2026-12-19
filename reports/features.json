@@ -1,0 +1,42 @@
+{
+  "columns": [
+    "numeric__words",
+    "numeric__chars",
+    "numeric__title_chars",
+    "numeric__price",
+    "numeric__year",
+    "onehot__category_<absent>",
+    "onehot__category_Accessories & Supplies",
+    "onehot__category_Camera & Photo",
+    "onehot__category_Car & Vehicle Electronics",
+    "onehot__category_Computers & Accessories",
+    "onehot__category_Electronics Gift Guide - Top Tech for Gifting",
+    "onehot__category_Electronics Warranties",
+    "onehot__category_GPS, Finders & Accessories",
+    "onehot__category_Headphones, Earbuds & Accessories",
+    "onehot__category_Home Audio",
+    "onehot__category_Household Batteries, Chargers & Accessories",
+    "onehot__category_Portable Audio & Video",
+    "onehot__category_Power Accessories",
+    "onehot__category_Security & Surveillance",
+    "onehot__category_Tech Accessories for Dads & Grads",
+    "onehot__category_Television & Video",
+    "onehot__category_Vehicle Electronics Accessories",
+    "onehot__category_Video Projectors",
+    "onehot__category_Wearable Technology",
+    "onehot__category_eBook Readers & Accessories",
+    "onehot__category_samsung_tradein",
+    "onehot__category_infrequent_sklearn",
+    "onehot__verified_purchase_False",
+    "onehot__verified_purchase_True",
+    "onehot__price_missing_False",
+    "onehot__price_missing_True"
+  ],
+  "weights": [
+    1.637968759141169,
+    3.8880433273156507,
+    3.044231814722192,
+    1.5794764752341193,
+    0.31538998783400174
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "dimensions": [
+    200000,
+    24
+  ],
+  "types": {
+    "rating": "nombre",
+    "title": "texte ou structure sérialisée",
+    "text": "texte ou structure sérialisée",
+    "images_x": "texte ou structure sérialisée",
+    "asin": "texte ou structure sérialisée",
+    "parent_asin": "texte ou structure sérialisée",
+    "user_id": "texte ou structure sérialisée",
+    "timestamp": "nombre",
+    "helpful_vote": "nombre",
+    "verified_purchase": "bool",
+    "main_category": "texte ou structure sérialisée",
+    "average_rating": "nombre",
+    "rating_number": "nombre",
+    "features": "texte ou structure sérialisée",
+    "description": "texte ou structure sérialisée",
+    "price": "texte mixte, conversion numérique partielle",
+    "images_y": "texte ou structure sérialisée",
+    "videos": "texte ou structure sérialisée",
+    "store": "texte ou structure sérialisée",
+    "categories": "texte ou structure sérialisée",
+    "details": "texte ou structure sérialisée",
+    "bought_together": "texte ou structure sérialisée",
+    "subtitle": "texte ou structure sérialisée",
+    "author": "texte ou structure sérialisée"
+  },
+  "absences": {
+    "rating": [
+      0,
+      0.0
+    ],
+    "title": [
+      51,
+      0.0255
+    ],
+    "text": [
+      238,
+      0.119
+    ],
+    "images_x": [
+      190887,
+      95.4435
+    ],
+    "asin": [
+      0,
+      0.0
+    ],
+    "parent_asin": [
+      0,
+      0.0
+    ],
+    "user_id": [
+      0,
+      0.0
+    ],
+    "timestamp": [
+      0,
+      0.0
+    ],
+    "helpful_vote": [
+      0,
+      0.0
+    ],
+    "verified_purchase": [
+      0,
+      0.0
+    ],
+    "main_category": [
+      3416,
+      1.708
+    ],
+    "average_rating": [
+      0,
+      0.0
+    ],
+    "rating_number": [
+      0,
+      0.0
+    ],
+    "features": [
+      17182,
+      8.591
+    ],
+    "description": [
+      99350,
+      49.675
+    ],
+    "price": [
+      83219,
+      41.6095
+    ],
+    "images_y": [
+      11,
+      0.0055
+    ],
+    "videos": [
+      59268,
+      29.634
+    ],
+    "store": [
+      233,
+      0.1165
+    ],
+    "categories": [
+      19342,
+      9.671
+    ],
+    "details": [
+      13485,
+      6.7425
+    ],
+    "bought_together": [
+      200000,
+      100.0
+    ],
+    "subtitle": [
+      199943,
+      99.9715
+    ],
+    "author": [
+      199952,
+      99.976
+    ]
+  },
+  "doublons_24": 15,
+  "doublons_6": 15,
+  "collisions_client_asin_ms": 15,
+  "notes_invalides": 0,
+  "temps_invalides": 0,
+  "dates": [
+    "1999-10-18 06:09:11+00:00",
+    "2023-09-07 13:49:09.827000+00:00"
+  ],
+  "prix_invalides": 11,
+  "prix_zero": 0,
+  "identifiants_invalides": {
+    "asin": 0,
+    "parent_asin": 0
+  },
+  "produits": 97522,
+  "clients": 196658,
+  "produits_sans_meta": 0,
+  "conflits_meta": 0,
+  "racines_produits": {
+    "Electronics": 92388,
+    "?": 4963,
+    "Car & Vehicle Electronics": 114,
+    "Amazon Devices & Accessories": 57
+  },
+  "produits_url": 97513,
+  "avis_url": 199989,
+  "langues_2000_avis_40_caracteres_min": {
+    "en": 1980,
+    "es": 17,
+    "sv": 1,
+    "fr": 1,
+    "ca": 1
+  },
+  "statistiques": {
+    "rating": {
+      "count": 200000.0,
+      "mean": 4.099235,
+      "std": 1.412334021473653,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 5.0,
+      "75%": 5.0,
+      "95%": 5.0,
+      "99%": 5.0,
+      "max": 5.0
+    },
+    "timestamp": {
+      "count": 200000.0,
+      "mean": 1532141159123.1904,
+      "std": 103703763853.61528,
+      "min": 940226951000.0,
+      "25%": 1461214887250.0,
+      "50%": 1550741155650.5,
+      "75%": 1613847131825.75,
+      "95%": 1670897265346.4,
+      "99%": 1682407605052.6501,
+      "max": 1694094549827.0
+    },
+    "helpful_vote": {
+      "count": 200000.0,
+      "mean": 1.068445,
+      "std": 14.338201009959933,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "95%": 3.0,
+      "99%": 15.0,
+      "max": 3149.0
+    },
+    "average_rating": {
+      "count": 200000.0,
+      "mean": 4.276055,
+      "std": 0.4158865251279596,
+      "min": 1.0,
+      "25%": 4.1,
+      "50%": 4.4,
+      "75%": 4.6,
+      "95%": 4.7,
+      "99%": 4.8,
+      "max": 5.0
+    },
+    "rating_number": {
+      "count": 200000.0,
+      "mean": 22282.419745,
+      "std": 86422.53286547163,
+      "min": 1.0,
+      "25%": 211.0,
+      "50%": 1303.0,
+      "75%": 7672.0,
+      "95%": 103235.0,
+      "99%": 474536.0,
+      "max": 1034896.0
+    },
+    "price": {
+      "count": 116770.0,
+      "mean": 71.78299160743342,
+      "std": 180.14979577982663,
+      "min": 0.01,
+      "25%": 13.99,
+      "50%": 26.94,
+      "75%": 65.99,
+      "95%": 259.99,
+      "99%": 684.0,
+      "max": 17937.16
+    },
+    "length": {
+      "count": 200000.0,
+      "mean": 240.954065,
+      "std": 413.99997079088644,
+      "min": 0.0,
+      "25%": 48.0,
+      "50%": 122.0,
+      "75%": 272.0,
+      "95%": 841.0,
+      "99%": 1882.0100000000093,
+      "max": 29125.0
+    }
+  },
+  "frequences": {
+    "main_category": {
+      "All Electronics": 55291,
+      "Computers": 52518,
+      "Cell Phones & Accessories": 19839,
+      "Camera & Photo": 19044,
+      "Home Audio & Theater": 15426,
+      "Amazon Devices": 14285,
+      "Industrial & Scientific": 3784,
+      "": 3416,
+      "Office Products": 2312,
+      "Tools & Home Improvement": 2293,
+      "Car Electronics": 2224,
+      "Amazon Home": 1618,
+      "Apple Products": 1544,
+      "AMAZON FASHION": 1354,
+      "Sports & Outdoors": 1104,
+      "Automotive": 1010,
+      "Musical Instruments": 872,
+      "Health & Personal Care": 454,
+      "GPS & Navigation": 347,
+      "Portable Audio & Accessories": 338
+    },
+    "store": {
+      "Amazon": 11614,
+      "SAMSUNG": 3170,
+      "Amazon Basics": 2425,
+      "Amazon Renewed": 2404,
+      "Sony": 2355,
+      "Logitech": 2099,
+      "SanDisk": 1900,
+      "Apple": 1730,
+      "Fintie": 1526,
+      "Anker": 1476,
+      "NETGEAR": 1388,
+      "ASUS": 1316,
+      "TP-Link": 1211,
+      "Garmin": 1147,
+      "HP": 900,
+      "Canon": 895,
+      "Panasonic": 850,
+      "Western Digital": 849,
+      "Ring": 840,
+      "ProCase": 826
+    },
+    "verified_purchase": {
+      "True": 184581,
+      "False": 15419
+    },
+    "rating": {
+      "5.0": 126825,
+      "4.0": 25327,
+      "1.0": 24421,
+      "3.0": 13139,
+      "2.0": 10288
+    }
+  },
+  "verification": {
+    "paires_identiques_jsonl": 15,
+    "avis_conserves": 199985,
+    "prix_manquants_apres": 83223,
+    "prix_bruts_invalides": {
+      "—": 10,
+      "from 24.48": 1
+    },
+    "sans_sous_categorie": 4963,
+    "prix_par_produit": {
+      "count": 47826.0,
+      "mean": 82.48852235185882,
+      "std": 228.73231156377167,
+      "min": 0.01,
+      "25%": 12.99,
+      "50%": 24.99,
+      "75%": 69.0,
+      "max": 17937.16
+    }
+  }
+}

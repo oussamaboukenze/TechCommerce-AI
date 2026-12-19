@@ -1,0 +1,30 @@
+{
+  "classification": {
+    "train": 139989,
+    "validation": 29998,
+    "test": 29998
+  },
+  "texte": {
+    "train": 139813,
+    "validation": 27716,
+    "test": 27665
+  },
+  "seq2seq": {
+    "train": 27876,
+    "validation": 5977,
+    "test": 5931
+  },
+  "variables": 31,
+  "paniers": {
+    "train": 998377,
+    "validation": 213938,
+    "test": 213938,
+    "undated": 9013
+  },
+  "images": {
+    "train": 14000,
+    "test": 3000,
+    "validation": 3000
+  },
+  "classes_cnn": 18
+}

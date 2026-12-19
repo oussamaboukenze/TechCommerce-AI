@@ -1,0 +1,1007 @@
+<meta charset=utf-8><title>Audit Amazon</title><style>body{font:17px system-ui;margin:4% auto;max-width:960px;color:#14324a}td,th{padding:6px}pre{background:#f1f6fa;padding:20px;overflow:auto}</style><h1>Amazon Electronics · Audit avant nettoyage</h1><p>Absences en nombre et en %, structures vides incluses. Statistiques pondérées par avis. Aucun identifiant natif d’avis. Voir doublons.csv et la méthodologie pour les décisions.</p><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Nombre</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>rating</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>title</th>
+      <td>51.0</td>
+      <td>0.0255</td>
+    </tr>
+    <tr>
+      <th>text</th>
+      <td>238.0</td>
+      <td>0.1190</td>
+    </tr>
+    <tr>
+      <th>images_x</th>
+      <td>190887.0</td>
+      <td>95.4435</td>
+    </tr>
+    <tr>
+      <th>asin</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>parent_asin</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>user_id</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>timestamp</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>helpful_vote</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>verified_purchase</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>main_category</th>
+      <td>3416.0</td>
+      <td>1.7080</td>
+    </tr>
+    <tr>
+      <th>average_rating</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>rating_number</th>
+      <td>0.0</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <th>features</th>
+      <td>17182.0</td>
+      <td>8.5910</td>
+    </tr>
+    <tr>
+      <th>description</th>
+      <td>99350.0</td>
+      <td>49.6750</td>
+    </tr>
+    <tr>
+      <th>price</th>
+      <td>83219.0</td>
+      <td>41.6095</td>
+    </tr>
+    <tr>
+      <th>images_y</th>
+      <td>11.0</td>
+      <td>0.0055</td>
+    </tr>
+    <tr>
+      <th>videos</th>
+      <td>59268.0</td>
+      <td>29.6340</td>
+    </tr>
+    <tr>
+      <th>store</th>
+      <td>233.0</td>
+      <td>0.1165</td>
+    </tr>
+    <tr>
+      <th>categories</th>
+      <td>19342.0</td>
+      <td>9.6710</td>
+    </tr>
+    <tr>
+      <th>details</th>
+      <td>13485.0</td>
+      <td>6.7425</td>
+    </tr>
+    <tr>
+      <th>bought_together</th>
+      <td>200000.0</td>
+      <td>100.0000</td>
+    </tr>
+    <tr>
+      <th>subtitle</th>
+      <td>199943.0</td>
+      <td>99.9715</td>
+    </tr>
+    <tr>
+      <th>author</th>
+      <td>199952.0</td>
+      <td>99.9760</td>
+    </tr>
+  </tbody>
+</table><h2>Contrôles après vérification</h2><p>Les 15 paires coïncident sur les 24 champs et dans le JSONL. On garde la première ligne de chaque paire. Les 11 prix non numériques restent accessibles dans price_raw. Les 238 avis sans texte restent dans le master.</p><h2>Notes</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rating</th>
+      <th>avis</th>
+      <th>note</th>
+      <th>prix_median</th>
+      <th>prix_connus</th>
+      <th>mots</th>
+      <th>verifies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>24419</td>
+      <td>1.0</td>
+      <td>27.99</td>
+      <td>13815</td>
+      <td>49.937</td>
+      <td>0.897</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>10287</td>
+      <td>2.0</td>
+      <td>29.99</td>
+      <td>5599</td>
+      <td>65.027</td>
+      <td>0.901</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>13139</td>
+      <td>3.0</td>
+      <td>29.99</td>
+      <td>7068</td>
+      <td>63.476</td>
+      <td>0.907</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>25324</td>
+      <td>4.0</td>
+      <td>29.99</td>
+      <td>13605</td>
+      <td>60.526</td>
+      <td>0.905</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>126816</td>
+      <td>5.0</td>
+      <td>25.32</td>
+      <td>76675</td>
+      <td>36.466</td>
+      <td>0.935</td>
+    </tr>
+  </tbody>
+</table><h2>Évolution par année UTC</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>year</th>
+      <th>avis</th>
+      <th>note</th>
+      <th>prix_median</th>
+      <th>prix_connus</th>
+      <th>mots</th>
+      <th>verifies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1999</td>
+      <td>1</td>
+      <td>5.000</td>
+      <td>Absent</td>
+      <td>0</td>
+      <td>139.000</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>2000</td>
+      <td>12</td>
+      <td>4.667</td>
+      <td>22.990</td>
+      <td>4</td>
+      <td>108.167</td>
+      <td>0.083</td>
+    </tr>
+    <tr>
+      <td>2001</td>
+      <td>23</td>
+      <td>4.130</td>
+      <td>27.490</td>
+      <td>4</td>
+      <td>186.130</td>
+      <td>0.217</td>
+    </tr>
+    <tr>
+      <td>2002</td>
+      <td>54</td>
+      <td>3.667</td>
+      <td>57.990</td>
+      <td>12</td>
+      <td>136.963</td>
+      <td>0.130</td>
+    </tr>
+    <tr>
+      <td>2003</td>
+      <td>63</td>
+      <td>4.032</td>
+      <td>40.900</td>
+      <td>18</td>
+      <td>223.159</td>
+      <td>0.222</td>
+    </tr>
+    <tr>
+      <td>2004</td>
+      <td>84</td>
+      <td>3.607</td>
+      <td>72.000</td>
+      <td>29</td>
+      <td>186.250</td>
+      <td>0.214</td>
+    </tr>
+    <tr>
+      <td>2005</td>
+      <td>146</td>
+      <td>3.610</td>
+      <td>72.000</td>
+      <td>36</td>
+      <td>166.466</td>
+      <td>0.247</td>
+    </tr>
+    <tr>
+      <td>2006</td>
+      <td>281</td>
+      <td>3.758</td>
+      <td>99.970</td>
+      <td>74</td>
+      <td>139.975</td>
+      <td>0.338</td>
+    </tr>
+    <tr>
+      <td>2007</td>
+      <td>560</td>
+      <td>4.025</td>
+      <td>99.900</td>
+      <td>181</td>
+      <td>110.825</td>
+      <td>0.461</td>
+    </tr>
+    <tr>
+      <td>2008</td>
+      <td>703</td>
+      <td>4.053</td>
+      <td>72.000</td>
+      <td>210</td>
+      <td>111.626</td>
+      <td>0.512</td>
+    </tr>
+    <tr>
+      <td>2009</td>
+      <td>1032</td>
+      <td>3.946</td>
+      <td>75.990</td>
+      <td>333</td>
+      <td>123.610</td>
+      <td>0.605</td>
+    </tr>
+    <tr>
+      <td>2010</td>
+      <td>1422</td>
+      <td>4.030</td>
+      <td>54.990</td>
+      <td>413</td>
+      <td>118.063</td>
+      <td>0.790</td>
+    </tr>
+    <tr>
+      <td>2011</td>
+      <td>2398</td>
+      <td>4.037</td>
+      <td>39.990</td>
+      <td>785</td>
+      <td>113.606</td>
+      <td>0.839</td>
+    </tr>
+    <tr>
+      <td>2012</td>
+      <td>3618</td>
+      <td>4.025</td>
+      <td>29.990</td>
+      <td>1274</td>
+      <td>93.497</td>
+      <td>0.854</td>
+    </tr>
+    <tr>
+      <td>2013</td>
+      <td>7830</td>
+      <td>4.103</td>
+      <td>29.990</td>
+      <td>2991</td>
+      <td>70.925</td>
+      <td>0.916</td>
+    </tr>
+    <tr>
+      <td>2014</td>
+      <td>11068</td>
+      <td>4.153</td>
+      <td>29.980</td>
+      <td>4513</td>
+      <td>52.444</td>
+      <td>0.889</td>
+    </tr>
+    <tr>
+      <td>2015</td>
+      <td>15478</td>
+      <td>4.177</td>
+      <td>27.120</td>
+      <td>6840</td>
+      <td>39.576</td>
+      <td>0.935</td>
+    </tr>
+    <tr>
+      <td>2016</td>
+      <td>17071</td>
+      <td>4.180</td>
+      <td>26.990</td>
+      <td>8080</td>
+      <td>40.157</td>
+      <td>0.923</td>
+    </tr>
+    <tr>
+      <td>2017</td>
+      <td>17209</td>
+      <td>4.136</td>
+      <td>24.990</td>
+      <td>8410</td>
+      <td>37.064</td>
+      <td>0.921</td>
+    </tr>
+    <tr>
+      <td>2018</td>
+      <td>17880</td>
+      <td>4.116</td>
+      <td>23.990</td>
+      <td>9377</td>
+      <td>35.966</td>
+      <td>0.946</td>
+    </tr>
+    <tr>
+      <td>2019</td>
+      <td>22694</td>
+      <td>4.194</td>
+      <td>24.665</td>
+      <td>12956</td>
+      <td>36.405</td>
+      <td>0.954</td>
+    </tr>
+    <tr>
+      <td>2020</td>
+      <td>26137</td>
+      <td>4.145</td>
+      <td>24.990</td>
+      <td>17071</td>
+      <td>37.595</td>
+      <td>0.955</td>
+    </tr>
+    <tr>
+      <td>2021</td>
+      <td>24516</td>
+      <td>4.016</td>
+      <td>26.990</td>
+      <td>17866</td>
+      <td>37.426</td>
+      <td>0.952</td>
+    </tr>
+    <tr>
+      <td>2022</td>
+      <td>20935</td>
+      <td>3.947</td>
+      <td>27.990</td>
+      <td>17417</td>
+      <td>43.159</td>
+      <td>0.915</td>
+    </tr>
+    <tr>
+      <td>2023</td>
+      <td>8770</td>
+      <td>3.956</td>
+      <td>29.990</td>
+      <td>7868</td>
+      <td>43.533</td>
+      <td>0.890</td>
+    </tr>
+  </tbody>
+</table><h2>Prix par produit, 15 premières catégories</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>category</th>
+      <th>size</th>
+      <th>count</th>
+      <th>median</th>
+      <th>min</th>
+      <th>max</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Computers &amp; Accessories</td>
+      <td>39938</td>
+      <td>19812</td>
+      <td>24.990</td>
+      <td>0.01</td>
+      <td>17937.16</td>
+    </tr>
+    <tr>
+      <td>Camera &amp; Photo</td>
+      <td>12364</td>
+      <td>6354</td>
+      <td>35.990</td>
+      <td>1.99</td>
+      <td>6515.37</td>
+    </tr>
+    <tr>
+      <td>Headphones, Earbuds &amp; Accessories</td>
+      <td>8174</td>
+      <td>3659</td>
+      <td>18.990</td>
+      <td>1.20</td>
+      <td>3249.00</td>
+    </tr>
+    <tr>
+      <td>Television &amp; Video</td>
+      <td>7814</td>
+      <td>4248</td>
+      <td>19.750</td>
+      <td>1.49</td>
+      <td>9997.99</td>
+    </tr>
+    <tr>
+      <td>Absent</td>
+      <td>4963</td>
+      <td>1182</td>
+      <td>29.950</td>
+      <td>0.01</td>
+      <td>3295.00</td>
+    </tr>
+    <tr>
+      <td>Portable Audio &amp; Video</td>
+      <td>4720</td>
+      <td>2035</td>
+      <td>39.950</td>
+      <td>0.01</td>
+      <td>999.00</td>
+    </tr>
+    <tr>
+      <td>Home Audio</td>
+      <td>4247</td>
+      <td>2293</td>
+      <td>21.990</td>
+      <td>0.70</td>
+      <td>5598.00</td>
+    </tr>
+    <tr>
+      <td>Car &amp; Vehicle Electronics</td>
+      <td>3791</td>
+      <td>2147</td>
+      <td>59.930</td>
+      <td>2.50</td>
+      <td>1195.00</td>
+    </tr>
+    <tr>
+      <td>Accessories &amp; Supplies</td>
+      <td>2901</td>
+      <td>1785</td>
+      <td>16.990</td>
+      <td>1.99</td>
+      <td>920.00</td>
+    </tr>
+    <tr>
+      <td>Wearable Technology</td>
+      <td>1839</td>
+      <td>836</td>
+      <td>16.990</td>
+      <td>3.49</td>
+      <td>399.99</td>
+    </tr>
+    <tr>
+      <td>GPS, Finders &amp; Accessories</td>
+      <td>1466</td>
+      <td>805</td>
+      <td>19.950</td>
+      <td>1.25</td>
+      <td>1389.00</td>
+    </tr>
+    <tr>
+      <td>Security &amp; Surveillance</td>
+      <td>1399</td>
+      <td>711</td>
+      <td>38.990</td>
+      <td>3.99</td>
+      <td>1699.99</td>
+    </tr>
+    <tr>
+      <td>Power Accessories</td>
+      <td>945</td>
+      <td>682</td>
+      <td>14.970</td>
+      <td>4.19</td>
+      <td>1049.95</td>
+    </tr>
+    <tr>
+      <td>Electronics Warranties</td>
+      <td>638</td>
+      <td>270</td>
+      <td>17.975</td>
+      <td>1.42</td>
+      <td>479.84</td>
+    </tr>
+    <tr>
+      <td>eBook Readers &amp; Accessories</td>
+      <td>534</td>
+      <td>164</td>
+      <td>17.990</td>
+      <td>1.18</td>
+      <td>159.00</td>
+    </tr>
+  </tbody>
+</table><h2>Images utilisables par classe</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>category</th>
+      <th>test</th>
+      <th>train</th>
+      <th>validation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Accessories &amp; Supplies</td>
+      <td>92</td>
+      <td>431</td>
+      <td>92</td>
+    </tr>
+    <tr>
+      <td>Camera &amp; Photo</td>
+      <td>404</td>
+      <td>1885</td>
+      <td>404</td>
+    </tr>
+    <tr>
+      <td>Car &amp; Vehicle Electronics</td>
+      <td>128</td>
+      <td>599</td>
+      <td>129</td>
+    </tr>
+    <tr>
+      <td>Computers &amp; Accessories</td>
+      <td>1303</td>
+      <td>6083</td>
+      <td>1304</td>
+    </tr>
+    <tr>
+      <td>Electronics Warranties</td>
+      <td>5</td>
+      <td>22</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>GPS, Finders &amp; Accessories</td>
+      <td>50</td>
+      <td>230</td>
+      <td>49</td>
+    </tr>
+    <tr>
+      <td>Headphones, Earbuds &amp; Accessories</td>
+      <td>269</td>
+      <td>1252</td>
+      <td>268</td>
+    </tr>
+    <tr>
+      <td>Home Audio</td>
+      <td>142</td>
+      <td>663</td>
+      <td>142</td>
+    </tr>
+    <tr>
+      <td>Household Batteries, Chargers &amp; Accessories</td>
+      <td>15</td>
+      <td>72</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Portable Audio &amp; Video</td>
+      <td>161</td>
+      <td>750</td>
+      <td>161</td>
+    </tr>
+    <tr>
+      <td>Power Accessories</td>
+      <td>31</td>
+      <td>146</td>
+      <td>32</td>
+    </tr>
+    <tr>
+      <td>Security &amp; Surveillance</td>
+      <td>46</td>
+      <td>213</td>
+      <td>45</td>
+    </tr>
+    <tr>
+      <td>Television &amp; Video</td>
+      <td>257</td>
+      <td>1202</td>
+      <td>258</td>
+    </tr>
+    <tr>
+      <td>Vehicle Electronics Accessories</td>
+      <td>3</td>
+      <td>16</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Video Projectors</td>
+      <td>16</td>
+      <td>76</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <td>Wearable Technology</td>
+      <td>59</td>
+      <td>272</td>
+      <td>58</td>
+    </tr>
+    <tr>
+      <td>eBook Readers &amp; Accessories</td>
+      <td>14</td>
+      <td>65</td>
+      <td>14</td>
+    </tr>
+    <tr>
+      <td>samsung_tradein</td>
+      <td>5</td>
+      <td>23</td>
+      <td>4</td>
+    </tr>
+  </tbody>
+</table><h2>Contrôles et distributions</h2><pre>{
+  &quot;dimensions&quot;: [
+    200000,
+    24
+  ],
+  &quot;types&quot;: {
+    &quot;rating&quot;: &quot;nombre&quot;,
+    &quot;title&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;text&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;images_x&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;asin&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;parent_asin&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;user_id&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;timestamp&quot;: &quot;nombre&quot;,
+    &quot;helpful_vote&quot;: &quot;nombre&quot;,
+    &quot;verified_purchase&quot;: &quot;bool&quot;,
+    &quot;main_category&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;average_rating&quot;: &quot;nombre&quot;,
+    &quot;rating_number&quot;: &quot;nombre&quot;,
+    &quot;features&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;description&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;price&quot;: &quot;texte mixte, conversion numérique partielle&quot;,
+    &quot;images_y&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;videos&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;store&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;categories&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;details&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;bought_together&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;subtitle&quot;: &quot;texte ou structure sérialisée&quot;,
+    &quot;author&quot;: &quot;texte ou structure sérialisée&quot;
+  },
+  &quot;absences&quot;: {
+    &quot;rating&quot;: [
+      0,
+      0.0
+    ],
+    &quot;title&quot;: [
+      51,
+      0.0255
+    ],
+    &quot;text&quot;: [
+      238,
+      0.119
+    ],
+    &quot;images_x&quot;: [
+      190887,
+      95.4435
+    ],
+    &quot;asin&quot;: [
+      0,
+      0.0
+    ],
+    &quot;parent_asin&quot;: [
+      0,
+      0.0
+    ],
+    &quot;user_id&quot;: [
+      0,
+      0.0
+    ],
+    &quot;timestamp&quot;: [
+      0,
+      0.0
+    ],
+    &quot;helpful_vote&quot;: [
+      0,
+      0.0
+    ],
+    &quot;verified_purchase&quot;: [
+      0,
+      0.0
+    ],
+    &quot;main_category&quot;: [
+      3416,
+      1.708
+    ],
+    &quot;average_rating&quot;: [
+      0,
+      0.0
+    ],
+    &quot;rating_number&quot;: [
+      0,
+      0.0
+    ],
+    &quot;features&quot;: [
+      17182,
+      8.591
+    ],
+    &quot;description&quot;: [
+      99350,
+      49.675
+    ],
+    &quot;price&quot;: [
+      83219,
+      41.6095
+    ],
+    &quot;images_y&quot;: [
+      11,
+      0.0055
+    ],
+    &quot;videos&quot;: [
+      59268,
+      29.634
+    ],
+    &quot;store&quot;: [
+      233,
+      0.1165
+    ],
+    &quot;categories&quot;: [
+      19342,
+      9.671
+    ],
+    &quot;details&quot;: [
+      13485,
+      6.7425
+    ],
+    &quot;bought_together&quot;: [
+      200000,
+      100.0
+    ],
+    &quot;subtitle&quot;: [
+      199943,
+      99.9715
+    ],
+    &quot;author&quot;: [
+      199952,
+      99.976
+    ]
+  },
+  &quot;doublons_24&quot;: 15,
+  &quot;doublons_6&quot;: 15,
+  &quot;collisions_client_asin_ms&quot;: 15,
+  &quot;notes_invalides&quot;: 0,
+  &quot;temps_invalides&quot;: 0,
+  &quot;dates&quot;: [
+    &quot;1999-10-18 06:09:11+00:00&quot;,
+    &quot;2023-09-07 13:49:09.827000+00:00&quot;
+  ],
+  &quot;prix_invalides&quot;: 11,
+  &quot;prix_zero&quot;: 0,
+  &quot;identifiants_invalides&quot;: {
+    &quot;asin&quot;: 0,
+    &quot;parent_asin&quot;: 0
+  },
+  &quot;produits&quot;: 97522,
+  &quot;clients&quot;: 196658,
+  &quot;produits_sans_meta&quot;: 0,
+  &quot;conflits_meta&quot;: 0,
+  &quot;racines_produits&quot;: {
+    &quot;Electronics&quot;: 92388,
+    &quot;?&quot;: 4963,
+    &quot;Car &amp; Vehicle Electronics&quot;: 114,
+    &quot;Amazon Devices &amp; Accessories&quot;: 57
+  },
+  &quot;produits_url&quot;: 97513,
+  &quot;avis_url&quot;: 199989,
+  &quot;langues_2000_avis_40_caracteres_min&quot;: {
+    &quot;en&quot;: 1980,
+    &quot;es&quot;: 17,
+    &quot;sv&quot;: 1,
+    &quot;fr&quot;: 1,
+    &quot;ca&quot;: 1
+  },
+  &quot;statistiques&quot;: {
+    &quot;rating&quot;: {
+      &quot;count&quot;: 200000.0,
+      &quot;mean&quot;: 4.099235,
+      &quot;std&quot;: 1.412334021473653,
+      &quot;min&quot;: 1.0,
+      &quot;25%&quot;: 4.0,
+      &quot;50%&quot;: 5.0,
+      &quot;75%&quot;: 5.0,
+      &quot;95%&quot;: 5.0,
+      &quot;99%&quot;: 5.0,
+      &quot;max&quot;: 5.0
+    },
+    &quot;timestamp&quot;: {
+      &quot;count&quot;: 200000.0,
+      &quot;mean&quot;: 1532141159123.1904,
+      &quot;std&quot;: 103703763853.61528,
+      &quot;min&quot;: 940226951000.0,
+      &quot;25%&quot;: 1461214887250.0,
+      &quot;50%&quot;: 1550741155650.5,
+      &quot;75%&quot;: 1613847131825.75,
+      &quot;95%&quot;: 1670897265346.4,
+      &quot;99%&quot;: 1682407605052.6501,
+      &quot;max&quot;: 1694094549827.0
+    },
+    &quot;helpful_vote&quot;: {
+      &quot;count&quot;: 200000.0,
+      &quot;mean&quot;: 1.068445,
+      &quot;std&quot;: 14.338201009959933,
+      &quot;min&quot;: 0.0,
+      &quot;25%&quot;: 0.0,
+      &quot;50%&quot;: 0.0,
+      &quot;75%&quot;: 0.0,
+      &quot;95%&quot;: 3.0,
+      &quot;99%&quot;: 15.0,
+      &quot;max&quot;: 3149.0
+    },
+    &quot;average_rating&quot;: {
+      &quot;count&quot;: 200000.0,
+      &quot;mean&quot;: 4.276055,
+      &quot;std&quot;: 0.4158865251279596,
+      &quot;min&quot;: 1.0,
+      &quot;25%&quot;: 4.1,
+      &quot;50%&quot;: 4.4,
+      &quot;75%&quot;: 4.6,
+      &quot;95%&quot;: 4.7,
+      &quot;99%&quot;: 4.8,
+      &quot;max&quot;: 5.0
+    },
+    &quot;rating_number&quot;: {
+      &quot;count&quot;: 200000.0,
+      &quot;mean&quot;: 22282.419745,
+      &quot;std&quot;: 86422.53286547163,
+      &quot;min&quot;: 1.0,
+      &quot;25%&quot;: 211.0,
+      &quot;50%&quot;: 1303.0,
+      &quot;75%&quot;: 7672.0,
+      &quot;95%&quot;: 103235.0,
+      &quot;99%&quot;: 474536.0,
+      &quot;max&quot;: 1034896.0
+    },
+    &quot;price&quot;: {
+      &quot;count&quot;: 116770.0,
+      &quot;mean&quot;: 71.78299160743342,
+      &quot;std&quot;: 180.14979577982663,
+      &quot;min&quot;: 0.01,
+      &quot;25%&quot;: 13.99,
+      &quot;50%&quot;: 26.94,
+      &quot;75%&quot;: 65.99,
+      &quot;95%&quot;: 259.99,
+      &quot;99%&quot;: 684.0,
+      &quot;max&quot;: 17937.16
+    },
+    &quot;length&quot;: {
+      &quot;count&quot;: 200000.0,
+      &quot;mean&quot;: 240.954065,
+      &quot;std&quot;: 413.99997079088644,
+      &quot;min&quot;: 0.0,
+      &quot;25%&quot;: 48.0,
+      &quot;50%&quot;: 122.0,
+      &quot;75%&quot;: 272.0,
+      &quot;95%&quot;: 841.0,
+      &quot;99%&quot;: 1882.0100000000093,
+      &quot;max&quot;: 29125.0
+    }
+  },
+  &quot;frequences&quot;: {
+    &quot;main_category&quot;: {
+      &quot;All Electronics&quot;: 55291,
+      &quot;Computers&quot;: 52518,
+      &quot;Cell Phones &amp; Accessories&quot;: 19839,
+      &quot;Camera &amp; Photo&quot;: 19044,
+      &quot;Home Audio &amp; Theater&quot;: 15426,
+      &quot;Amazon Devices&quot;: 14285,
+      &quot;Industrial &amp; Scientific&quot;: 3784,
+      &quot;&quot;: 3416,
+      &quot;Office Products&quot;: 2312,
+      &quot;Tools &amp; Home Improvement&quot;: 2293,
+      &quot;Car Electronics&quot;: 2224,
+      &quot;Amazon Home&quot;: 1618,
+      &quot;Apple Products&quot;: 1544,
+      &quot;AMAZON FASHION&quot;: 1354,
+      &quot;Sports &amp; Outdoors&quot;: 1104,
+      &quot;Automotive&quot;: 1010,
+      &quot;Musical Instruments&quot;: 872,
+      &quot;Health &amp; Personal Care&quot;: 454,
+      &quot;GPS &amp; Navigation&quot;: 347,
+      &quot;Portable Audio &amp; Accessories&quot;: 338
+    },
+    &quot;store&quot;: {
+      &quot;Amazon&quot;: 11614,
+      &quot;SAMSUNG&quot;: 3170,
+      &quot;Amazon Basics&quot;: 2425,
+      &quot;Amazon Renewed&quot;: 2404,
+      &quot;Sony&quot;: 2355,
+      &quot;Logitech&quot;: 2099,
+      &quot;SanDisk&quot;: 1900,
+      &quot;Apple&quot;: 1730,
+      &quot;Fintie&quot;: 1526,
+      &quot;Anker&quot;: 1476,
+      &quot;NETGEAR&quot;: 1388,
+      &quot;ASUS&quot;: 1316,
+      &quot;TP-Link&quot;: 1211,
+      &quot;Garmin&quot;: 1147,
+      &quot;HP&quot;: 900,
+      &quot;Canon&quot;: 895,
+      &quot;Panasonic&quot;: 850,
+      &quot;Western Digital&quot;: 849,
+      &quot;Ring&quot;: 840,
+      &quot;ProCase&quot;: 826
+    },
+    &quot;verified_purchase&quot;: {
+      &quot;True&quot;: 184581,
+      &quot;False&quot;: 15419
+    },
+    &quot;rating&quot;: {
+      &quot;5.0&quot;: 126825,
+      &quot;4.0&quot;: 25327,
+      &quot;1.0&quot;: 24421,
+      &quot;3.0&quot;: 13139,
+      &quot;2.0&quot;: 10288
+    }
+  },
+  &quot;verification&quot;: {
+    &quot;paires_identiques_jsonl&quot;: 15,
+    &quot;avis_conserves&quot;: 199985,
+    &quot;prix_manquants_apres&quot;: 83223,
+    &quot;prix_bruts_invalides&quot;: {
+      &quot;—&quot;: 10,
+      &quot;from 24.48&quot;: 1
+    },
+    &quot;sans_sous_categorie&quot;: 4963,
+    &quot;prix_par_produit&quot;: {
+      &quot;count&quot;: 47826.0,
+      &quot;mean&quot;: 82.48852235185882,
+      &quot;std&quot;: 228.73231156377167,
+      &quot;min&quot;: 0.01,
+      &quot;25%&quot;: 12.99,
+      &quot;50%&quot;: 24.99,
+      &quot;75%&quot;: 69.0,
+      &quot;max&quot;: 17937.16
+    }
+  }
+}</pre>

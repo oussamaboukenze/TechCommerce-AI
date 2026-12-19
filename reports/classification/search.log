@@ -1,0 +1,36 @@
+Dummy
+Fitting 5 folds for each of 1 candidates, totalling 5 fits
+  method  mean_train_f1_macro  mean_test_f1_macro  mean_fit_time
+0   none             0.155221            0.155221       0.691392
+Initial
+Fitting 5 folds for each of 1 candidates, totalling 5 fits
+  method  mean_train_f1_macro  mean_test_f1_macro  mean_fit_time
+0   none             0.229044            0.226175       1.797372
+Arbre
+Fitting 5 folds for each of 10 candidates, totalling 50 fits
+   method  mean_train_f1_macro  mean_test_f1_macro  mean_fit_time
+0    none             0.324623            0.317543       4.579997
+1  weight             0.399425            0.390128       4.803589
+2    over             0.403268            0.392247      16.347986
+3   under             0.395340            0.389418       1.987811
+4  weight             0.431449            0.403258       6.553746
+5  weight             0.458906            0.414412       4.651061
+6    none             0.445598            0.380714       5.945599
+7  weight             0.424659            0.411057       5.312269
+8    over             0.445151            0.404510      21.205883
+9   under             0.426596            0.370893       1.654464
+Foret
+Fitting 5 folds for each of 5 candidates, totalling 25 fits
+   method  mean_train_f1_macro  mean_test_f1_macro  mean_fit_time
+0    none             0.355476            0.331793      17.826294
+1  weight             0.519905            0.455175      15.181551
+2  weight             0.627867            0.457259      39.455509
+3   under             0.571250            0.449321       5.096578
+4    over             0.596026            0.457409      73.157741
+MLP
+Fitting 5 folds for each of 4 candidates, totalling 20 fits
+   method  mean_train_f1_macro  mean_test_f1_macro  mean_fit_time
+0    none             0.387792            0.381275      10.353961
+1  weight             0.447351            0.440608       7.059918
+2  weight             0.448136            0.439419      12.059345
+3  weight             0.443838            0.436789       9.070173

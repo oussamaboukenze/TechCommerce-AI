@@ -1,0 +1,18 @@
+{
+  "lignes": 2633521,
+  "sans_client": 2069352,
+  "annees": {
+    "2020": 2613890,
+    "1970": 19631
+  },
+  "commandes": 1435266,
+  "produits": 25113,
+  "liens": 2632846,
+  "multi": 563204,
+  "splits": {
+    "train": 998377,
+    "validation": 213938,
+    "test": 213938,
+    "undated": 9013
+  }
+}

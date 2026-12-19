@@ -1,0 +1,35 @@
+feature,importance
+num__words,0.4402429940764724
+num__title_chars,0.2657141519288086
+num__year,0.2342924534917522
+num__chars,0.017042261385019738
+num__price,0.01169145804383453
+cat__price_missing_True,0.007313514246662593
+cat__category_<absent>,0.006653770040905168
+cat__verified_purchase_True,0.005882552149827769
+"cat__category_Headphones, Earbuds & Accessories",0.004036068769163733
+cat__price_missing_False,0.0033931932280409473
+cat__category_Computers & Accessories,0.0015312692364535907
+"cat__category_GPS, Finders & Accessories",0.0009356914276626431
+cat__category_Video Projectors,0.0005697195964951291
+cat__category_Portable Audio & Video,0.00044519698635789176
+cat__category_Home Audio,0.00025570539254315754
+cat__category_Camera & Photo,0.0
+cat__category_Amazon Device Accessories,0.0
+cat__category_AmazonBasics Accessories,0.0
+cat__category_Gaming Accessories,0.0
+cat__category_Car & Vehicle Electronics,0.0
+cat__category_Electronics Gift Guide - Top Tech for Gifting,0.0
+cat__category_Electronics Warranties,0.0
+cat__category_Accessories & Supplies,0.0
+cat__category_Security & Surveillance,0.0
+cat__category_Power Accessories,0.0
+"cat__category_Household Batteries, Chargers & Accessories",0.0
+cat__category_Vehicle Electronics Accessories,0.0
+cat__category_Television & Video,0.0
+cat__category_Tech Accessories for Dads & Grads,0.0
+cat__category_Wearable Technology,0.0
+cat__category_infrequent_sklearn,0.0
+cat__category_samsung_tradein,0.0
+cat__category_eBook Readers & Accessories,0.0
+cat__verified_purchase_False,0.0

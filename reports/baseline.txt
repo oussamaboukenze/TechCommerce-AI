@@ -1,0 +1,2 @@
+None validation accuracy 0.6424428295219682 F1 macro 0.2311119448378937
+balanced validation accuracy 0.3377225148343223 F1 macro 0.2480500920275329

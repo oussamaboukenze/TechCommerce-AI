@@ -1,0 +1,57 @@
+{
+  "Dummy": [
+    "dummy",
+    false,
+    "none",
+    {}
+  ],
+  "Initial": [
+    "tree",
+    false,
+    "none",
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 50
+    }
+  ],
+  "Arbre": [
+    "tree",
+    true,
+    "weight",
+    {
+      "criterion": "gini",
+      "max_depth": 16,
+      "min_samples_split": 100,
+      "min_samples_leaf": 40,
+      "max_features": 0.7,
+      "ccp_alpha": 0
+    }
+  ],
+  "Foret": [
+    "forest",
+    true,
+    "over",
+    {
+      "n_estimators": 32,
+      "max_depth": 16,
+      "min_samples_split": 40,
+      "min_samples_leaf": 15,
+      "max_features": "sqrt",
+      "n_jobs": 1
+    }
+  ],
+  "MLP": [
+    "mlp",
+    true,
+    "weight",
+    {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "activation": "relu",
+      "learning_rate_init": 0.004,
+      "batch_size": 512,
+      "alpha": 0.001
+    }
+  ]
+}
